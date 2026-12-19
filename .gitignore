@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+datasets/
+cache_features/
+outputs/
